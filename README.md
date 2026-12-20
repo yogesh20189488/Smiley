@@ -119,8 +119,7 @@ Validate the HTML and CSS code and execute the web application in Localhost.
 
 
 ## OUTPUT!
-[alt text](<yog/Screenshot 2026-12-20 202041.png>)
-
+![alt text](<yog/Screenshot 2026-12-20 202041.png>)
 
 
 ## RESULT
