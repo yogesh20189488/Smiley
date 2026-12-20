@@ -1,0 +1,93 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: Arial, sans-serif;
+    background-color: #e8f4f8;
+    text-align: center;
+    padding: 20px;
+}
+
+h1 {
+    color: #164e63;
+    margin-bottom: 8px;
+}
+
+.subtitle {
+    color: #555;
+    margin-bottom: 25px;
+}
+
+.container {
+    display: flex;
+    justify-content: center;
+    gap: 25px;
+    flex-wrap: wrap;
+}
+
+.tools {
+    background-color: white;
+    padding: 20px;
+    width: 220px;
+    border-radius: 12px;
+}
+
+.tools h3 {
+    margin: 15px 0 10px;
+    color: #164e63;
+}
+
+button {
+    padding: 10px;
+    margin: 5px;
+    border: none;
+    border-radius: 6px;
+    background-color: #0e7490;
+    color: white;
+    cursor: pointer;
+}
+
+button:hover {
+    background-color: #155e75;
+}
+
+.tool.active {
+    background-color: #f59e0b;
+}
+
+#colorPicker {
+    width: 70px;
+    height: 35px;
+}
+
+#brushSize {
+    width: 100%;
+}
+
+.drawing-area {
+    background-color: white;
+    padding: 20px;
+    border-radius: 12px;
+}
+
+.drawing-area h2 {
+    color: #164e63;
+    margin-bottom: 15px;
+}
+
+canvas {
+    background-color: white;
+    border: 2px solid #164e63;
+    width: 100%;
+    max-width: 800px;
+    touch-action: none;
+}
+
+@media (max-width: 600px) {
+    .drawing-area {
+        width: 100%;
+    }
+}
